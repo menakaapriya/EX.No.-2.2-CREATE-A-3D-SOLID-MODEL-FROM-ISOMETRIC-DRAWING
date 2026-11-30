@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Date :30/11/2026
 
 ## AIM: 
 
@@ -11,100 +11,85 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+1. Create a New Sketch:
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+    Open autodesk fusion 360 on your computer. From the Design workspace, select the
+Create Sketch option from the toolbar. The sketch environment will open with the available
+construction planes.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+2. Prepare the sheet :
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+    Set up a landscape drawing sheet with a border.Leave room for the front view at the
+lower left, the top view above it, the side view to the right, and the isometric view at the upper
+right.Use thin lines for construction, dimensions, and centre lines; thick lines for visible outlines;
+and dashed lines for hidden edges.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+3. Construct the front view :
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+   Draw a horizontal line for the bottom of the base.Mark two base-hole centres on that line,
+56 mm apart. Draw the base’s rounded ends as R18 arcs, and join them with horizontal lines.
+Check that the overall base length is 92 mm. Draw a Ø16 hole at each marked centre. Draw a
+vertical centreline halfway between the two base holes. On this centreline, locate the upper hole
+centre 68 mm above the bottom of the base. Draw the upper lug’s rounded top, marked R15,
+and its Ø20 hole. Draw the lug sides sloping down toward the base, following the front view in
+the reference. Add the central web and the visible edges where the lug meets the base. Use
+dashed lines for edges hidden behind the front surface. Draw centre lines through all three
+Holes.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+4. Project the top view :
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+   From the front view, project vertical construction lines through the base ends, hole
+centres, and lug edges.Draw the base footprint and the raised central feature as they appear in
+the top view. Show the hole locations and any visible internal edges. Use dashed lines for
+features hidden from above. Check that the projected centreline and features align with the front
+View.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+5. Project the side view :
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+    Project horizontal construction lines from the front view to carry across the base, lug, and
+hole heights. Draw the side profile to the specified 83 mm overall height and 40 mm depth.
+Show the stepped outline of the upright and the sloping reinforcing web connecting it to the
+base. Add visible edges, centre lines, and dashed hidden edges for the holes and internal
+Features.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+6. Draw the isometric view :
+
+    Draw the base using the two 30° directions and a vertical axis. Lay out the base using its
+92 mm length and the 40 mm depth shown in the side view. Place the two base holes 56 mm
+apart and sketch them as ellipses. Draw the upright lug, rounded top, and upper hole. Sketch
+the holes as ellipses in isometric. Add the sloping reinforcing web between the upright and the
+base. Darken the visible edges and add hidden edges if your drawing convention requires them. 
+
+7. Dimension and check the drawing :
+
+    Add the dimensions shown in the reference: 92, 56, 68, 83, 40, R18, R15, Ø16, and Ø20.
+Then check that the views align, centre lines pass through the holes, and hidden edges use
+dashed lines.
+
+8. Finish the Sketch:
+
+    Check the final drawing for correct geometry, dimensions, view arrangement, and ISO
+standard representation, select Finish Sketch. Make any necessary corrections before finalizing
+the drawing. This exits the sketching environment and saves the completed 2D sketch within the
+Fusion 360 design.
+
+
+9. Save the Final Project:
+
+   Check the completed 2D sketch against the given reference drawing. Save the Fusion 360
+design with an appropriate project name. Ensure that the dimensions, symmetrical profile and
+central cutout match the required design . Save the completed Fusion 360 design and drawing
+file with the appropriate project name.Thus the given sketch is drawn and drafted using fusion 360 total
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+
+<img width="1013" height="732" alt="Screenshot 2026-11-29 211209" src="https://github.com/user-attachments/assets/9c62be7b-a864-4efa-b71f-6cb4b2b2b800" />
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
