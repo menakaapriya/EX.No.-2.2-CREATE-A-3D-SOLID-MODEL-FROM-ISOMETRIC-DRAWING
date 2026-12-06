@@ -85,7 +85,9 @@ file with the appropriate project name.Thus the given sketch is drawn and drafte
 
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+
+<img width="777" height="665" alt="Screenshot 2026-12-06 221942" src="https://github.com/user-attachments/assets/9bb205b1-f795-451d-ad27-68c6075c2414" />
+
 
 Output:
 
